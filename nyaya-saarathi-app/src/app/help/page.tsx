@@ -4,7 +4,7 @@ import React from 'react';
 import { SafetyBanner } from '@/components/content/SafetyBanner';
 import { OfficialLinksPanel } from '@/components/export/OfficialLinksPanel';
 import { InfoCard } from '@/components/content/InfoCard';
-import { ShieldCheck, Info } from 'lucide-react';
+import { Info } from 'lucide-react';
 
 export default function HelpPage() {
   const links = [

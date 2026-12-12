@@ -1,4 +1,4 @@
-# Nyaya Saarathi — Complete Working System Design
+# Nyaya Sarathi — Complete Working System Design
 
 **AI-Powered Evidence Map and Legal-Aid Preparation Assistant**
 *Find the missing pieces. Organize the evidence. Take the next step.*

@@ -1,4 +1,4 @@
-# Nyaya Saarathi — End-to-End Build, Move, Run and Demo Guide
+# Nyaya Sarathi — End-to-End Build, Move, Run and Demo Guide
 
 **From an empty folder to a rehearsed demo, on any laptop — including your friend's — without breaking anything.**
 

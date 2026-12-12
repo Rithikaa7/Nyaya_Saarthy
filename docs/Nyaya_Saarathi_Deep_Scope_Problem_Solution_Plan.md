@@ -1,4 +1,4 @@
-# Nyaya Saarathi — Deep-Scope Problem & Solution Plan
+# Nyaya Sarathi — Deep-Scope Problem & Solution Plan
 
 *Prepared 10 October 2026. Companion to the finalized architecture files (Build Guide, Technical Architecture, Full System Design), which remain the source of truth. Nothing here redesigns that stack; where a problem would eventually need a different technology, it is flagged as a future decision, not a change.*
 

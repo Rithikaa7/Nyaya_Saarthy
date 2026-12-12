@@ -1,4 +1,4 @@
-# Nyaya Saarathi — Complete Technical Architecture
+# Nyaya Sarathi — Complete Technical Architecture
 
 **Portable, single-machine build: Streamlit + Python + SQLite + PyMuPDF + Pydantic + LLM (with offline mock mode)**
 
